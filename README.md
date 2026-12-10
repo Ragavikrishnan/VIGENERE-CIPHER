@@ -86,7 +86,8 @@ int main() {
 ```
 
 ## OUTPUT
-<img width="940" height="506" alt="image" src="https://github.com/user-attachments/assets/e52431aa-5cf4-4168-b015-44cffd47339c" />
+<img width="1886" height="685" alt="image" src="https://github.com/user-attachments/assets/339885ca-744b-4617-b6c1-299041ad2716" />
+
 
 ## RESULT
 This program is executed successfully.
